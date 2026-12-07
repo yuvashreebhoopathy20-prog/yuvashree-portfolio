@@ -5,7 +5,7 @@ function Skills() {
 
       <div className="skills-heading">
         <p className="section-label">WHAT I WORK WITH</p>
-        <h2>Technical Skills<span>.</span></h2>
+        <h2 className="hero-name">Technical Skills<span>.</span></h2>
         <p>
           Technologies and tools I'm learning and
           working with to build software applications.

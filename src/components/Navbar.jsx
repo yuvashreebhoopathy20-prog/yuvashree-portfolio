@@ -2,7 +2,7 @@ function Navbar(){
     return(
         <nav className="navbar">
             <div className="logo">
-                Y<span>.</span>
+                YB<span>.</span>
             </div>
 
             <ul className="nav-links">

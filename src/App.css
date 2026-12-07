@@ -20,7 +20,9 @@ body{
 
 .logo{
   font-size: 30px;
-  font-weight: bold;
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: #ffffff;
 }
 
 .logo span{
@@ -73,12 +75,16 @@ body{
   margin-bottom: 20px;
 }
 
-.hero h1 {
-  font-size: 68px;
-  margin-bottom: 15px;
+.hero-name {
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 15px 0;
+  overflow-wrap: normal;
 }
 
-.hero h1 span {
+.hero-name span {
   color: #00d09c;
 }
 

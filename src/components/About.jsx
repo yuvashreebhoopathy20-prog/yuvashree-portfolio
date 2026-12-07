@@ -5,7 +5,7 @@ function About() {
 
       <div className="about-heading">
         <p className="section-label">GET TO KNOW ME</p>
-        <h2>About Me<span>.</span></h2>
+        <h2 className="hero-name">About Me<span>.</span></h2>
       </div>
 
       <div className="about-content">

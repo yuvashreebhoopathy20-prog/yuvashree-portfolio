@@ -5,7 +5,7 @@ function Experience() {
 
       <div className="experience-heading">
         <p className="section-label">MY BACKGROUND</p>
-        <h2>Experience & Education<span>.</span></h2>
+        <h2 className="hero-name">Experience & Education<span>.</span></h2>
         <p>
           My professional journey, academic background
           and continuous learning.

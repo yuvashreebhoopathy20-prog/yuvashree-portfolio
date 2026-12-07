@@ -5,7 +5,7 @@ function Projects() {
 
       <div className="projects-heading">
         <p className="section-label">MY WORK</p>
-        <h2>Featured Project<span>.</span></h2>
+        <h2 className="hero-name">Featured Project<span>.</span></h2>
         <p>
           Applying my development skills through
           hands-on projects.

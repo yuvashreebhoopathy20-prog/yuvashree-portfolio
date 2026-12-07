@@ -6,7 +6,7 @@ function Contact() {
       <div className="contact-heading">
         <p className="section-label">GET IN TOUCH</p>
 
-        <h2>Let's Connect<span>.</span></h2>
+        <h2 className="hero-name">Let's Connect<span>.</span></h2>
 
         <p>
           I'm open to opportunities where I can

@@ -9,7 +9,7 @@ function Hero() {
           HELLO, I'M
         </p>
 
-        <h1>
+        <h1 className="hero-name">
           Yuvashree Bhoopathy<span>.</span>
         </h1>
 
