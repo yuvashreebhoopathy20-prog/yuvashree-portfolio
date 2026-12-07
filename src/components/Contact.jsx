@@ -23,7 +23,7 @@ function Contact() {
 
           <p>Let's connect over email.</p>
 
-          <a href="mailto:your-email@gmail.com">
+          <a href="mailto:yuvashreebhoopathy20@gmail.com">
             yuvashreebhoopathy20@gmail.com
           </a>
 
